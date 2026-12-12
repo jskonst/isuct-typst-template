@@ -1,5 +1,4 @@
 #import "../../src/export.typ": appendix-heading, appendixes, gost, kursovoy-title
-
 #show: gost.with(
   title-template: kursovoy-title,
   department: "информационных технологий и цифровой экономики",
@@ -12,14 +11,15 @@
     position: "к.п.н., доцент каф. философии",
     name: "М.Е. Торшинин",
   ),
-  city: "Иваново",
-  year: 2026,
+  city: "Иваново,",
+  year: "2026 г.",
 )
 
 #import "numbering.typ": gost-numbering, start-appendix
 #show: gost-numbering
 #show table: set text(size: 12pt)
 #show table: set par(leading: 0.5em, justify: false, first-line-indent: 0pt)
+#show figure.where(kind: table): set block(breakable: false)
 
 #outline()
 
@@ -28,6 +28,10 @@
 #include "chapters/03-proektnaya-chast.typ"
 #include "chapters/04-zaklyuchenie.typ"
 
+#show bibliography: it => {
+  show "Сс.": "С."
+  it
+}
 #bibliography("refs.bib")
 
 #show: appendixes

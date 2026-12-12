@@ -43,7 +43,6 @@
 #appendix-heading("справочное")[SQL-скрипт создания таблиц локальной базы данных]
 
 ```sql
-PRAGMA journal_mode = WAL;
 PRAGMA foreign_keys = ON;
 
 CREATE TABLE IF NOT EXISTS organizations (

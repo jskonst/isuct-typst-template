@@ -110,17 +110,12 @@
   set text(font: serif, lang: "ru", hyphenate: false)
 
   letterhead-block(letterhead, department, weight: "bold")
-
-  // p6 (12 pt) + p7–p8 (14 pt) + два пустых абзаца по 20 pt, у LibreOffice
-  // они выше одинарного шага 23 pt: вместе 57.22 pt (снято с PDF бланка).
   blanks(1, pitch: pitch-12)
   blanks(2, pitch: pitch-14)
   v(57.22pt, weak: false)
 
   sheet-line(size: 20pt, weight: "bold", pitch: pitch-20, work-type)
   blanks(1, pitch: pitch-14)
-  // В Word у фразы «по дисциплине» случайно 14 pt на пробеле и букве «п»;
-  // в шаблоне вся строка 12 pt, как основная часть этой подписи.
   sheet-line(weight: "bold", pitch: pitch-14, discipline-lead)
   if discipline != none {
     sheet-line(weight: "bold", upper(discipline))
@@ -130,8 +125,6 @@
 
   blanks(3, pitch: pitch-14)
   let topic-text = if topic == none { "" } else { topic }
-  // Кириллица Typst чуть шире Word: чуть сжимаем межбуквенный пробел,
-  // чтобы типичная тема бланка осталась на одной строке.
   sheet-line(size: 14pt, weight: "bold", pitch: pitch-14, body-align: left)[
     #text(tracking: -0.55pt)[Тема: #topic-text]
   ]
@@ -153,16 +146,10 @@
     Проверил:
     #if checked != none { text(weight: "regular")[ #checked] }
   ]
-
-  // Семь пустых строк 14 pt и одиннадцать строк 12 pt до города, как в бланке.
   blanks(7, pitch: pitch-14)
   blanks(11, pitch: pitch-12)
   sheet-line[#city #year]
 }
-
-// ---------------------------------------------------------------------------
-// Отчёт по производственной практике (научно-исследовательская работа)
-// ---------------------------------------------------------------------------
 
 #let nir-title(
   letterhead: default-letterhead,
@@ -194,7 +181,6 @@
   )
   set text(font: serif, lang: "ru", hyphenate: false)
 
-  // В бланке Word шапка и кафедра набраны обычным, не жирным.
   letterhead-block(letterhead, department, weight: "regular")
   blanks(6)
 
