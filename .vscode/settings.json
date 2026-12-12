@@ -1,0 +1,6 @@
+{
+  // Режим lockDatabase: Tinymist определяет главный файл проекта по tinymist.lock,
+  // поэтому в главах (chapters/*.typ) резолвятся ссылки на метки и литературу
+  // из других файлов, а не выдаются ложные ошибки "label does not exist".
+  "tinymist.projectResolution": "lockDatabase"
+}

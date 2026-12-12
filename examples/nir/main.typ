@@ -1,5 +1,5 @@
 #import "../../src/export.typ": gost, nir-title
-
+#bibliography("refs.bib")
 // Пример отчёта по производственной практике (НИР): титульный лист
 // повторяет бланк reference/nir.docx (направление 09.03.02, 2026).
 #show: gost.with(
@@ -62,3 +62,9 @@
 = Заключение
 
 Отчёт по НИР использует те же правила оформления, что и остальные примеры шаблона: поля ГОСТ, Times New Roman или Liberation Serif, заголовки слева. Заголовок «Заключение» в тексте прописными и без номера; в содержании он остаётся «Заключение».
+
+#include "chapters/01-vvedenie.typ"
+#include "chapters/02-proektirovanie.typ"
+#include "chapters/03-realizaciya.typ"
+#include "chapters/04-testirovanie.typ"
+#include "chapters/05-zaklyuchenie.typ"
