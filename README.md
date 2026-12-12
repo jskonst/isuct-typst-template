@@ -6,8 +6,8 @@
 
 | Работа | Папка | Готовый PDF |
 |---|---|---|
-| Курсовая — «Проектная деятельность» | [`examples/kursovoy/`](examples/kursovoy/) | [`results/kursovoy.pdf`](results/kursovoy.pdf) |
-| Курсовой проект — «Психология и педагогика» | [`examples/kursovoy-billdo/`](examples/kursovoy-billdo/) | собирается локально |
+| Курсовая — «Проектная деятельность» | [`examples/kursovoy/`](examples/kursovoy/) | [`results/kursovoy.pdf`](results/kursovaya_for_jskonst.pdf) |
+| Курсовой проект — «Психология и педагогика» | [`examples/kursovoy-billdo/`](examples/kursovoy-billdo/) | [`results/kursovaya_psycho.pdf`](results/kursovaya_psycho.pdf) |
 | Отчёт по НИР (производственная практика) | [`examples/nir/`](examples/nir/) | [`results/nir.pdf`](results/nir.pdf) |
 | Выпускная работа (ВКР) | [`examples/isit-diploma/`](examples/isit-diploma/) | [`results/example.pdf`](results/example.pdf) |
 
@@ -37,7 +37,7 @@ examples/kursovoy/
 └── numbering.typ
 ```
 
-PDF: [`results/kursovoy.pdf`](results/kursovoy.pdf), постранично — [`results/pages/kursovoy-*.png`](results/pages/)
+PDF: [`results/kursovoy.pdf`](results/kursovaya_for_jskonst.pdf)
 
 ---
 
@@ -67,8 +67,7 @@ examples/kursovoy-billdo/
 └── README.md                   отдельная инструкция по этой работе
 ```
 
-PDF собирается локально: `typst compile --root . examples/kursovoy-billdo/main.typ results/kursovoy-billdo.pdf`
-
+PDF: [`results/kursovaya_psycho.pdf`](results/kursovaya_psycho.pdf)
 ---
 
 ## 3. Отчёт по НИР (производственная практика)
@@ -93,7 +92,7 @@ examples/nir/
 └── numbering.typ
 ```
 
-PDF: [`results/nir.pdf`](results/nir.pdf), постранично — [`results/pages/nir-*.png`](results/pages/)
+PDF: [`results/nir.pdf`](results/nir.pdf)
 
 ---
 
