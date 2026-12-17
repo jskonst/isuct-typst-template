@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470">
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto"><path d="M0 0L10 4L0 8Z" fill="#344d5e"/></marker>
+    <marker id="back" markerWidth="10" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M10 0L0 4L10 8Z" fill="#637b8a"/></marker>
+    <style>
+      text { font-family: "Liberation Serif", "Times New Roman", serif; fill:#183247; }
+      .box { fill:#edf3f7; stroke:#486579; stroke-width:1.6; }
+      .app { fill:#fbfcfd; stroke:#486579; stroke-width:2; }
+      .inner { fill:#f3f6f8; stroke:#8294a1; stroke-width:1.3; }
+      .store { fill:#f6f4e9; stroke:#847746; stroke-width:1.4; }
+      .label { font-size:19px; text-anchor:middle; }
+      .head { font-size:21px; font-weight:bold; }
+      .msg { stroke:#344d5e; stroke-width:1.7; marker-end:url(#arrow); fill:none; }
+      .ret { stroke:#637b8a; stroke-width:1.6; stroke-dasharray:7 4; marker-end:url(#back); fill:none; }
+      .note { font-size:16px; fill:#506979; }
+    </style>
+  </defs>
+  <rect x="12" y="135" width="165" height="105" rx="8" class="box"/>
+  <text x="94" y="170" class="label"><tspan x="94">Входные данные</tspan><tspan x="94" dy="24">текст произведения</tspan><tspan x="94" dy="23">автор и название</tspan></text>
+
+  <rect x="200" y="42" width="575" height="390" rx="10" class="app"/>
+  <text x="487" y="78" class="head" text-anchor="middle">Программа на Python</text>
+  <rect x="220" y="120" width="150" height="78" rx="6" class="inner"/>
+  <text x="295" y="151" class="label"><tspan x="295">Проверка</tspan><tspan x="295" dy="23">входа</tspan></text>
+  <rect x="410" y="120" width="155" height="78" rx="6" class="inner"/>
+  <text x="487" y="151" class="label"><tspan x="487">Формирование</tspan><tspan x="487" dy="23">запроса RCTF</tspan></text>
+  <rect x="605" y="120" width="150" height="78" rx="6" class="inner"/>
+  <text x="680" y="151" class="label"><tspan x="680">HTTP-вызов</tspan><tspan x="680" dy="23">API</tspan></text>
+
+  <rect x="350" y="275" width="230" height="76" rx="6" class="inner"/>
+  <text x="465" y="307" class="label"><tspan x="465">Разбор ответа</tspan><tspan x="465" dy="23">и проверка JSON</tspan></text>
+  <rect x="350" y="370" width="230" height="48" rx="6" class="store"/>
+  <text x="465" y="400" class="label">Сохранение артефактов</text>
+  <rect x="610" y="285" width="145" height="60" rx="6" class="store"/>
+  <text x="682" y="309" class="label"><tspan x="682">Журнал</tspan><tspan x="682" dy="21">ошибок</tspan></text>
+
+  <rect x="830" y="123" width="155" height="105" rx="8" class="box"/>
+  <text x="907" y="160" class="label"><tspan x="907">Локальный</tspan><tspan x="907" dy="23">сервер Ollama</tspan><tspan x="907" dy="23">HTTP API</tspan></text>
+  <rect x="1030" y="123" width="158" height="105" rx="8" class="box"/>
+  <text x="1109" y="160" class="label"><tspan x="1109">Большая</tspan><tspan x="1109" dy="23">языковая</tspan><tspan x="1109" dy="23">модель</tspan></text>
+
+  <line x1="177" y1="187" x2="216" y2="187" class="msg"/>
+  <line x1="370" y1="159" x2="403" y2="159" class="msg"/>
+  <line x1="565" y1="159" x2="598" y2="159" class="msg"/>
+  <line x1="755" y1="159" x2="823" y2="159" class="msg"/>
+  <text x="789" y="148" class="note" text-anchor="middle">POST</text>
+  <line x1="985" y1="159" x2="1022" y2="159" class="msg"/>
+  <line x1="1022" y1="198" x2="985" y2="198" class="ret"/>
+
+  <path d="M907 228V258H465V267" class="ret"/>
+  <text x="690" y="244" class="note" text-anchor="middle">JSON-ответ</text>
+  <path d="M465 351V366" class="msg"/>
+  <path d="M580 313H602" class="msg"/>
+</svg>

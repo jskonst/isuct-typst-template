@@ -1,0 +1,20 @@
+sequenceDiagram
+    actor User as Пользователь
+    participant App as Python-программа
+    participant API as Сервер Ollama
+    participant LLM as Языковая модель
+    participant FS as Файловая система
+    User->>App: Текст, автор, название
+    App->>App: Проверка входа и сборка RCTF
+    App->>API: POST /api/generate (prompt, format=json)
+    API->>LLM: Запрос на генерацию
+    LLM-->>API: Структурированный ответ
+    API-->>App: JSON в поле response
+    App->>App: Разбор JSON и проверка схемы
+    alt Схема пройдена
+        App->>FS: Сохранить артефакты
+        FS-->>App: Успешная запись
+        App-->>User: Результат обработки
+    else Ошибка API или схемы
+        App-->>User: Диагностическое сообщение
+    end

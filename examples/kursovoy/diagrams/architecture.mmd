@@ -1,0 +1,13 @@
+flowchart LR
+    User[Пользователь: текст и метаданные] --> App
+    subgraph App[Программа на Python]
+      Input[Проверка входа] --> Prompt[Формирование запроса RCTF]
+      Prompt --> Client[HTTP-клиент]
+      Client --> Parser[Разбор и проверка JSON]
+    end
+    Client -->|POST /api/generate| Ollama[Локальный сервер Ollama]
+    Ollama --> Model[Выбранная LLM]
+    Model --> Ollama
+    Ollama -->|Ответ API| Parser
+    Parser -->|валидные артефакты| Store[Файловая система]
+    Parser -->|ошибка проверки| Log[Журнал ошибок]

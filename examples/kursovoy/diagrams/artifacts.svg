@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390">
+ <rect x="1" y="1" width="958" height="388" rx="8" fill="#fff" stroke="#d2dbe1"/>
+ <style>
+  text { font-family:"Cascadia Mono","Consolas",monospace; font-size:19px; fill:#183247; }
+  .dir { fill:#254f6c; font-weight:600; }
+  .file { fill:#303d45; }
+  .meaning { font-family:"Liberation Serif","Times New Roman",serif; font-size:18px; fill:#657985; }
+ </style>
+ <text x="28" y="42" class="dir">output/</text>
+ <text x="28" y="82" class="dir">├── Автор А/</text>
+ <text x="28" y="122" class="dir">│   ├── Произведение А/</text>
+ <text x="28" y="162" class="file">│   │   ├── characters.json</text><text x="410" y="162" class="meaning">Персонажи</text>
+ <text x="28" y="202" class="file">│   │   ├── locations.json</text><text x="410" y="202" class="meaning">Окружение (локации)</text>
+ <text x="28" y="242" class="file">│   │   └── setting.json</text><text x="410" y="242" class="meaning">Сеттинг</text>
+ <text x="28" y="282" class="dir">│   └── Произведение Б/</text>
+ <text x="28" y="322" class="file">│       ├── characters.json</text><text x="410" y="322" class="meaning">Персонажи</text>
+ <text x="28" y="362" class="file">│       └── … (та же схема артефактов)</text>
+ <text x="675" y="82" class="dir">└── Другие авторы/…</text>
+</svg>
